@@ -106,7 +106,7 @@
 
     dropZone.addEventListener('click', () => fileInput.click());
     fileInput.addEventListener('change', async (e) => {
-      const file = e.target.files;
+      const file = e.target.files.item(0);
       if (!file || file.type !== 'application/pdf') return;
       baseName = file.name.replace(/\.[^/.]+$/, '');
       docName.textContent = file.name;
